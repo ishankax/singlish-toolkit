@@ -3,6 +3,10 @@
 Small, dependency-free tools for **Singlish**: Sinhala typed in English letters, often mixed with English.
 The same word gets many spellings (`kawada`, `kewada`, `kwd`), which breaks search and language detection.
 
+```bash
+pip install singlish-toolkit
+```
+
 ```python
 from singlish import LangID, normalize, romanize
 

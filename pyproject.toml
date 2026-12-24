@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "singlish-toolkit"
+version = "0.1.0"
+description = "Romanize, normalize and language-tag Singlish (Sinhala typed in English letters)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Ishanka Rathnayaka" }]
+keywords = ["sinhala", "singlish", "romanization", "language-identification"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Natural Language :: Sinhala",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Repository = "https://github.com/ishankax/singlish-toolkit"
+
+[tool.setuptools]
+packages = ["singlish"]

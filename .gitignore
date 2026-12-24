@@ -3,3 +3,6 @@ __pycache__/
 .DS_Store
 *.jsonl
 data/
+build/
+dist/
+*.egg-info/
